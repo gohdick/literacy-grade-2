@@ -1,0 +1,358 @@
+{
+  "consonants": [
+    {
+      "id": "kor-kai",
+      "title": "ก ไก่",
+      "letter": "ก",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082044.png",
+      "sound": "https://example.com/audio/kor-kai.mp3",
+      "class": "middle",
+      "rtgs": "ko kai",
+      "pronunciation": "เสียง ก เหมือนในคำว่า กา",
+      "examples": [
+        {
+          "word": "ไก่",
+          "rtgs": "kai",
+          "meaning": "chicken",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864499.png",
+          "sound": "https://example.com/audio/kai.mp3"
+        },
+        {
+          "word": "เกาะ",
+          "rtgs": "ko",
+          "meaning": "island",
+          "image": "https://cdn-icons-png.flaticon.com/512/2382/2382575.png",
+          "sound": "https://example.com/audio/ko.mp3"
+        },
+        {
+          "word": "แก้ว",
+          "rtgs": "kaeo",
+          "meaning": "glass",
+          "image": "https://cdn-icons-png.flaticon.com/512/867/867856.png",
+          "sound": "https://example.com/audio/kaeo.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง"
+      ]
+    },
+    {
+      "id": "khor-khai",
+      "title": "ข ไข่",
+      "letter": "ข",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082048.png",
+      "sound": "https://example.com/audio/khor-khai.mp3",
+      "class": "high",
+      "rtgs": "kho khai",
+      "pronunciation": "เสียง ข เหมือนในคำว่า ขา",
+      "examples": [
+        {
+          "word": "ไข่",
+          "rtgs": "khai",
+          "meaning": "egg",
+          "image": "https://cdn-icons-png.flaticon.com/512/1951/1951378.png",
+          "sound": "https://example.com/audio/khai.mp3"
+        },
+        {
+          "word": "เขา",
+          "rtgs": "khao",
+          "meaning": "mountain",
+          "image": "https://cdn-icons-png.flaticon.com/512/720/720014.png",
+          "sound": "https://example.com/audio/khao.mp3"
+        },
+        {
+          "word": "แขน",
+          "rtgs": "khaen",
+          "meaning": "arm",
+          "image": "https://cdn-icons-png.flaticon.com/512/2760/2760889.png",
+          "sound": "https://example.com/audio/khaen.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "เพิ่มหัวอักษรด้านบน"
+      ]
+    },
+    {
+      "id": "khor-khuat",
+      "title": "ฃ ขวด",
+      "letter": "ฃ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082050.png",
+      "sound": "https://example.com/audio/khor-khuat.mp3",
+      "class": "high",
+      "rtgs": "kho khuat",
+      "pronunciation": "เสียง ข เหมือนในคำว่า ขา (ปัจจุบันไม่ใช้แล้ว)",
+      "examples": [
+        {
+          "word": "ขวด",
+          "rtgs": "khuat",
+          "meaning": "bottle",
+          "image": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png",
+          "sound": "https://example.com/audio/khuat.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "เพิ่มหัวอักษรด้านบน",
+        "เพิ่มเส้นเล็กๆ ด้านบนขวา"
+      ]
+    },
+    {
+      "id": "khor-khwai",
+      "title": "ค ควาย",
+      "letter": "ค",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082052.png",
+      "sound": "https://example.com/audio/khor-khwai.mp3",
+      "class": "low",
+      "rtgs": "kho khwai",
+      "pronunciation": "เสียง ค เหมือนในคำว่า คา",
+      "examples": [
+        {
+          "word": "ควาย",
+          "rtgs": "khwai",
+          "meaning": "buffalo",
+          "image": "https://cdn-icons-png.flaticon.com/512/2395/2395796.png",
+          "sound": "https://example.com/audio/khwai.mp3"
+        },
+        {
+          "word": "คน",
+          "rtgs": "khon",
+          "meaning": "person",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/khon.mp3"
+        },
+        {
+          "word": "คาง",
+          "rtgs": "khang",
+          "meaning": "chin",
+          "image": "https://cdn-icons-png.flaticon.com/512/1326/1326377.png",
+          "sound": "https://example.com/audio/khang.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "เพิ่มขาอักษรด้านล่างซ้าย"
+      ]
+    },
+    {
+      "id": "khor-khon",
+      "title": "ฅ คน",
+      "letter": "ฅ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082054.png",
+      "sound": "https://example.com/audio/khor-khon.mp3",
+      "class": "low",
+      "rtgs": "kho khon",
+      "pronunciation": "เสียง ค เหมือนในคำว่า คา (ปัจจุบันไม่ใช้แล้ว)",
+      "examples": [
+        {
+          "word": "คน",
+          "rtgs": "khon",
+          "meaning": "person",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/khon.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "เพิ่มขาอักษรด้านล่างซ้าย",
+        "เพิ่มเส้นเล็กๆ ด้านบนขวา"
+      ]
+    },
+    {
+      "id": "khor-rakhang",
+      "title": "ฆ ระฆัง",
+      "letter": "ฆ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082056.png",
+      "sound": "https://example.com/audio/khor-rakhang.mp3",
+      "class": "low",
+      "rtgs": "kho rakhang",
+      "pronunciation": "เสียง ค เหมือนในคำว่า คา",
+      "examples": [
+        {
+          "word": "ระฆัง",
+          "rtgs": "rakhang",
+          "meaning": "bell",
+          "image": "https://cdn-icons-png.flaticon.com/512/3398/3398785.png",
+          "sound": "https://example.com/audio/rakhang.mp3"
+        },
+        {
+          "word": "ฆ้อง",
+          "rtgs": "khong",
+          "meaning": "gong",
+          "image": "https://cdn-icons-png.flaticon.com/512/3175/3175950.png",
+          "sound": "https://example.com/audio/khong.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นตรงลงมาจากบนลงล่าง",
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "เพิ่มเส้นโค้งด้านบนขวา"
+      ]
+    },
+    {
+      "id": "ngor-ngu",
+      "title": "ง งู",
+      "letter": "ง",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082058.png",
+      "sound": "https://example.com/audio/ngor-ngu.mp3",
+      "class": "low",
+      "rtgs": "ngo ngu",
+      "pronunciation": "เสียง ง เหมือนในคำว่า งา",
+      "examples": [
+        {
+          "word": "งู",
+          "rtgs": "ngu",
+          "meaning": "snake",
+          "image": "https://cdn-icons-png.flaticon.com/512/616/616578.png",
+          "sound": "https://example.com/audio/ngu.mp3"
+        },
+        {
+          "word": "งาม",
+          "rtgs": "ngam",
+          "meaning": "beautiful",
+          "image": "https://cdn-icons-png.flaticon.com/512/2829/2829832.png",
+          "sound": "https://example.com/audio/ngam.mp3"
+        },
+        {
+          "word": "เงิน",
+          "rtgs": "ngoen",
+          "meaning": "money",
+          "image": "https://cdn-icons-png.flaticon.com/512/2933/2933116.png",
+          "sound": "https://example.com/audio/ngoen.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นตรงลงมาจากด้านขวา",
+        "วาดเส้นโค้งจากด้านล่างไปทางซ้าย"
+      ]
+    },
+    {
+      "id": "jor-jan",
+      "title": "จ จาน",
+      "letter": "จ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082060.png",
+      "sound": "https://example.com/audio/jor-jan.mp3",
+      "class": "middle",
+      "rtgs": "cho chan",
+      "pronunciation": "เสียง จ เหมือนในคำว่า จา",
+      "examples": [
+        {
+          "word": "จาน",
+          "rtgs": "chan",
+          "meaning": "plate",
+          "image": "https://cdn-icons-png.flaticon.com/512/2454/2454297.png",
+          "sound": "https://example.com/audio/chan.mp3"
+        },
+        {
+          "word": "จิ้งจก",
+          "rtgs": "chingchok",
+          "meaning": "gecko",
+          "image": "https://cdn-icons-png.flaticon.com/512/1998/1998610.png",
+          "sound": "https://example.com/audio/chingchok.mp3"
+        },
+        {
+          "word": "จมูก",
+          "rtgs": "chamuk",
+          "meaning": "nose",
+          "image": "https://cdn-icons-png.flaticon.com/512/1326/1326382.png",
+          "sound": "https://example.com/audio/chamuk.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "วาดเส้นโค้งจากด้านล่างไปทางซ้าย"
+      ]
+    },
+    {
+      "id": "chor-ching",
+      "title": "ฉ ฉิ่ง",
+      "letter": "ฉ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082062.png",
+      "sound": "https://example.com/audio/chor-ching.mp3",
+      "class": "high",
+      "rtgs": "cho ching",
+      "pronunciation": "เสียง ช เหมือนในคำว่า ชา",
+      "examples": [
+        {
+          "word": "ฉิ่ง",
+          "rtgs": "ching",
+          "meaning": "cymbals",
+          "image": "https://cdn-icons-png.flaticon.com/512/3175/3175950.png",
+          "sound": "https://example.com/audio/ching.mp3"
+        },
+        {
+          "word": "ฉีด",
+          "rtgs": "chit",
+          "meaning": "inject",
+          "image": "https://cdn-icons-png.flaticon.com/512/3004/3004458.png",
+          "sound": "https://example.com/audio/chit.mp3"
+        },
+        {
+          "word": "ฉลาม",
+          "rtgs": "chalam",
+          "meaning": "shark",
+          "image": "https://cdn-icons-png.flaticon.com/512/3069/3069469.png",
+          "sound": "https://example.com/audio/chalam.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "วาดเส้นโค้งจากด้านล่างไปทางซ้าย",
+        "เพิ่มหัวอักษรด้านบน"
+      ]
+    },
+    {
+      "id": "chor-chang",
+      "title": "ช ช้าง",
+      "letter": "ช",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082064.png",
+      "sound": "https://example.com/audio/chor-chang.mp3",
+      "class": "low",
+      "rtgs": "cho chang",
+      "pronunciation": "เสียง ช เหมือนในคำว่า ชา",
+      "examples": [
+        {
+          "word": "ช้าง",
+          "rtgs": "chang",
+          "meaning": "elephant",
+          "image": "https://cdn-icons-png.flaticon.com/512/2395/2395796.png",
+          "sound": "https://example.com/audio/chang.mp3"
+        },
+        {
+          "word": "ชาม",
+          "rtgs": "cham",
+          "meaning": "bowl",
+          "image": "https://cdn-icons-png.flaticon.com/512/2454/2454299.png",
+          "sound": "https://example.com/audio/cham.mp3"
+        },
+        {
+          "word": "ชิงช้า",
+          "rtgs": "chingcha",
+          "meaning": "swing",
+          "image": "https://cdn-icons-png.flaticon.com/512/2942/2942655.png",
+          "sound": "https://example.com/audio/chingcha.mp3"
+        }
+      ],
+      "writingSteps": [
+        "วาดเส้นโค้งจากซ้ายไปขวา",
+        "วาดเส้นโค้งจากขวาลงมาด้านล่าง",
+        "วาดเส้นโค้งจากด้านล่างไปทางซ้าย",
+        "เพิ่มขาอักษรด้านล่างซ้าย"
+      ]
+    }
+  ]
+}

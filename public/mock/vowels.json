@@ -1,0 +1,626 @@
+{
+  "vowels": [
+    {
+      "id": "sara-a",
+      "title": "สระอะ",
+      "symbol": "ะ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082100.png",
+      "sound": "https://example.com/audio/sara-a.mp3",
+      "category": "single",
+      "position": "after",
+      "rtgs": "a",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า กะ",
+      "examples": [
+        {
+          "word": "กะ",
+          "rtgs": "ka",
+          "meaning": "to estimate",
+          "image": "https://cdn-icons-png.flaticon.com/512/3349/3349234.png",
+          "sound": "https://example.com/audio/ka.mp3"
+        },
+        {
+          "word": "จะ",
+          "rtgs": "cha",
+          "meaning": "will",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666505.png",
+          "sound": "https://example.com/audio/cha.mp3"
+        },
+        {
+          "word": "ละ",
+          "rtgs": "la",
+          "meaning": "to leave",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666501.png",
+          "sound": "https://example.com/audio/la.mp3"
+        }
+      ],
+      "practice": [
+        "กะ", "จะ", "ละ", "ตะ", "ปะ"
+      ]
+    },
+    {
+      "id": "sara-aa",
+      "title": "สระอา",
+      "symbol": "า",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082102.png",
+      "sound": "https://example.com/audio/sara-aa.mp3",
+      "category": "single",
+      "position": "after",
+      "rtgs": "aa",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า กา",
+      "examples": [
+        {
+          "word": "กา",
+          "rtgs": "kaa",
+          "meaning": "crow",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864528.png",
+          "sound": "https://example.com/audio/kaa.mp3"
+        },
+        {
+          "word": "ตา",
+          "rtgs": "taa",
+          "meaning": "eye",
+          "image": "https://cdn-icons-png.flaticon.com/512/1326/1326377.png",
+          "sound": "https://example.com/audio/taa.mp3"
+        },
+        {
+          "word": "ปา",
+          "rtgs": "paa",
+          "meaning": "to throw",
+          "image": "https://cdn-icons-png.flaticon.com/512/2586/2586226.png",
+          "sound": "https://example.com/audio/paa.mp3"
+        }
+      ],
+      "practice": [
+        "กา", "ตา", "ปา", "มา", "ลา"
+      ]
+    },
+    {
+      "id": "sara-i",
+      "title": "สระอิ",
+      "symbol": "ิ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082104.png",
+      "sound": "https://example.com/audio/sara-i.mp3",
+      "category": "single",
+      "position": "above",
+      "rtgs": "i",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า กิน",
+      "examples": [
+        {
+          "word": "กิน",
+          "rtgs": "kin",
+          "meaning": "to eat",
+          "image": "https://cdn-icons-png.flaticon.com/512/1046/1046857.png",
+          "sound": "https://example.com/audio/kin.mp3"
+        },
+        {
+          "word": "ปิด",
+          "rtgs": "pit",
+          "meaning": "to close",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666501.png",
+          "sound": "https://example.com/audio/pit.mp3"
+        },
+        {
+          "word": "ลิง",
+          "rtgs": "ling",
+          "meaning": "monkey",
+          "image": "https://cdn-icons-png.flaticon.com/512/1998/1998679.png",
+          "sound": "https://example.com/audio/ling.mp3"
+        }
+      ],
+      "practice": [
+        "กิน", "ปิด", "ลิง", "ดิน", "มิด"
+      ]
+    },
+    {
+      "id": "sara-ii",
+      "title": "สระอี",
+      "symbol": "ี",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082106.png",
+      "sound": "https://example.com/audio/sara-ii.mp3",
+      "category": "single",
+      "position": "above",
+      "rtgs": "ii",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า ปี",
+      "examples": [
+        {
+          "word": "ปี",
+          "rtgs": "pii",
+          "meaning": "year",
+          "image": "https://cdn-icons-png.flaticon.com/512/2693/2693507.png",
+          "sound": "https://example.com/audio/pii.mp3"
+        },
+        {
+          "word": "มี",
+          "rtgs": "mii",
+          "meaning": "to have",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666505.png",
+          "sound": "https://example.com/audio/mii.mp3"
+        },
+        {
+          "word": "ดี",
+          "rtgs": "dii",
+          "meaning": "good",
+          "image": "https://cdn-icons-png.flaticon.com/512/1533/1533913.png",
+          "sound": "https://example.com/audio/dii.mp3"
+        }
+      ],
+      "practice": [
+        "ปี", "มี", "ดี", "ตี", "สี"
+      ]
+    },
+    {
+      "id": "sara-ue",
+      "title": "สระอึ",
+      "symbol": "ึ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082108.png",
+      "sound": "https://example.com/audio/sara-ue.mp3",
+      "category": "single",
+      "position": "above",
+      "rtgs": "ue",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า ดึง",
+      "examples": [
+        {
+          "word": "ดึง",
+          "rtgs": "dueng",
+          "meaning": "to pull",
+          "image": "https://cdn-icons-png.flaticon.com/512/2586/2586226.png",
+          "sound": "https://example.com/audio/dueng.mp3"
+        },
+        {
+          "word": "ถึง",
+          "rtgs": "thueng",
+          "meaning": "to arrive",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666501.png",
+          "sound": "https://example.com/audio/thueng.mp3"
+        },
+        {
+          "word": "ซึม",
+          "rtgs": "suem",
+          "meaning": "to absorb",
+          "image": "https://cdn-icons-png.flaticon.com/512/3105/3105807.png",
+          "sound": "https://example.com/audio/suem.mp3"
+        }
+      ],
+      "practice": [
+        "ดึง", "ถึง", "ซึม", "ตึก", "ปึก"
+      ]
+    },
+    {
+      "id": "sara-uee",
+      "title": "สระอื",
+      "symbol": "ื",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082110.png",
+      "sound": "https://example.com/audio/sara-uee.mp3",
+      "category": "single",
+      "position": "above",
+      "rtgs": "uee",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า มือ",
+      "examples": [
+        {
+          "word": "มือ",
+          "rtgs": "muee",
+          "meaning": "hand",
+          "image": "https://cdn-icons-png.flaticon.com/512/2760/2760889.png",
+          "sound": "https://example.com/audio/muee.mp3"
+        },
+        {
+          "word": "ถือ",
+          "rtgs": "thuee",
+          "meaning": "to hold",
+          "image": "https://cdn-icons-png.flaticon.com/512/2586/2586226.png",
+          "sound": "https://example.com/audio/thuee.mp3"
+        },
+        {
+          "word": "ชื่อ",
+          "rtgs": "chuee",
+          "meaning": "name",
+          "image": "https://cdn-icons-png.flaticon.com/512/3349/3349234.png",
+          "sound": "https://example.com/audio/chuee.mp3"
+        }
+      ],
+      "practice": [
+        "มือ", "ถือ", "ชื่อ", "ลือ", "ยืน"
+      ]
+    },
+    {
+      "id": "sara-u",
+      "title": "สระอุ",
+      "symbol": "ุ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082112.png",
+      "sound": "https://example.com/audio/sara-u.mp3",
+      "category": "single",
+      "position": "below",
+      "rtgs": "u",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า ดุ",
+      "examples": [
+        {
+          "word": "ดุ",
+          "rtgs": "du",
+          "meaning": "to scold",
+          "image": "https://cdn-icons-png.flaticon.com/512/742/742752.png",
+          "sound": "https://example.com/audio/du.mp3"
+        },
+        {
+          "word": "ตุ๊กตา",
+          "rtgs": "tukta",
+          "meaning": "doll",
+          "image": "https://cdn-icons-png.flaticon.com/512/3082/3082066.png",
+          "sound": "https://example.com/audio/tukta.mp3"
+        },
+        {
+          "word": "นุ่ม",
+          "rtgs": "num",
+          "meaning": "soft",
+          "image": "https://cdn-icons-png.flaticon.com/512/1533/1533913.png",
+          "sound": "https://example.com/audio/num.mp3"
+        }
+      ],
+      "practice": [
+        "ดุ", "ตุ", "นุ", "มุ", "รุ"
+      ]
+    },
+    {
+      "id": "sara-uu",
+      "title": "สระอู",
+      "symbol": "ู",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082114.png",
+      "sound": "https://example.com/audio/sara-uu.mp3",
+      "category": "single",
+      "position": "below",
+      "rtgs": "uu",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า ดู",
+      "examples": [
+        {
+          "word": "ดู",
+          "rtgs": "duu",
+          "meaning": "to watch",
+          "image": "https://cdn-icons-png.flaticon.com/512/1326/1326377.png",
+          "sound": "https://example.com/audio/duu.mp3"
+        },
+        {
+          "word": "รู",
+          "rtgs": "ruu",
+          "meaning": "to know",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666505.png",
+          "sound": "https://example.com/audio/ruu.mp3"
+        },
+        {
+          "word": "หู",
+          "rtgs": "huu",
+          "meaning": "ear",
+          "image": "https://cdn-icons-png.flaticon.com/512/1326/1326377.png",
+          "sound": "https://example.com/audio/huu.mp3"
+        }
+      ],
+      "practice": [
+        "ดู", "รู", "หู", "ปู", "งู"
+      ]
+    },
+    {
+      "id": "sara-e",
+      "title": "สระเอะ",
+      "symbol": "เ-ะ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082116.png",
+      "sound": "https://example.com/audio/sara-e.mp3",
+      "category": "combined",
+      "position": "around",
+      "rtgs": "e",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า เละ",
+      "examples": [
+        {
+          "word": "เละ",
+          "rtgs": "le",
+          "meaning": "mushy",
+          "image": "https://cdn-icons-png.flaticon.com/512/3105/3105807.png",
+          "sound": "https://example.com/audio/le.mp3"
+        },
+        {
+          "word": "เกะ",
+          "rtgs": "ke",
+          "meaning": "a sound",
+          "image": "https://cdn-icons-png.flaticon.com/512/3349/3349234.png",
+          "sound": "https://example.com/audio/ke.mp3"
+        },
+        {
+          "word": "เปะ",
+          "rtgs": "pe",
+          "meaning": "exactly",
+          "image": "https://cdn-icons-png.flaticon.com/512/1533/1533913.png",
+          "sound": "https://example.com/audio/pe.mp3"
+        }
+      ],
+      "practice": [
+        "เละ", "เกะ", "เปะ", "เดะ", "เทะ"
+      ]
+    },
+    {
+      "id": "sara-ee",
+      "title": "สระเอ",
+      "symbol": "เ-",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082118.png",
+      "sound": "https://example.com/audio/sara-ee.mp3",
+      "category": "combined",
+      "position": "before",
+      "rtgs": "ee",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า เท",
+      "examples": [
+        {
+          "word": "เท",
+          "rtgs": "tee",
+          "meaning": "to pour",
+          "image": "https://cdn-icons-png.flaticon.com/512/2586/2586226.png",
+          "sound": "https://example.com/audio/tee.mp3"
+        },
+        {
+          "word": "เด็ก",
+          "rtgs": "dek",
+          "meaning": "child",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/dek.mp3"
+        },
+        {
+          "word": "เล็บ",
+          "rtgs": "lep",
+          "meaning": "nail",
+          "image": "https://cdn-icons-png.flaticon.com/512/2760/2760889.png",
+          "sound": "https://example.com/audio/lep.mp3"
+        }
+      ],
+      "practice": [
+        "เท", "เด", "เล", "เก", "เป"
+      ]
+    },
+    {
+      "id": "sara-ae",
+      "title": "สระแอะ",
+      "symbol": "แ-ะ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082120.png",
+      "sound": "https://example.com/audio/sara-ae.mp3",
+      "category": "combined",
+      "position": "around",
+      "rtgs": "ae",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า แปะ",
+      "examples": [
+        {
+          "word": "แปะ",
+          "rtgs": "pae",
+          "meaning": "to stick",
+          "image": "https://cdn-icons-png.flaticon.com/512/2586/2586226.png",
+          "sound": "https://example.com/audio/pae.mp3"
+        },
+        {
+          "word": "แกะ",
+          "rtgs": "kae",
+          "meaning": "sheep",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864505.png",
+          "sound": "https://example.com/audio/kae.mp3"
+        },
+        {
+          "word": "แตะ",
+          "rtgs": "tae",
+          "meaning": "to touch",
+          "image": "https://cdn-icons-png.flaticon.com/512/2760/2760889.png",
+          "sound": "https://example.com/audio/tae.mp3"
+        }
+      ],
+      "practice": [
+        "แปะ", "แกะ", "แตะ", "และ", "แดะ"
+      ]
+    },
+    {
+      "id": "sara-aee",
+      "title": "สระแอ",
+      "symbol": "แ-",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082122.png",
+      "sound": "https://example.com/audio/sara-aee.mp3",
+      "category": "combined",
+      "position": "before",
+      "rtgs": "aee",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า แก",
+      "examples": [
+        {
+          "word": "แก",
+          "rtgs": "kaee",
+          "meaning": "you (informal)",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/kaee.mp3"
+        },
+        {
+          "word": "แม่",
+          "rtgs": "maee",
+          "meaning": "mother",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/maee.mp3"
+        },
+        {
+          "word": "แพะ",
+          "rtgs": "phae",
+          "meaning": "goat",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864505.png",
+          "sound": "https://example.com/audio/phae.mp3"
+        }
+      ],
+      "practice": [
+        "แก", "แม่", "แพะ", "แล", "แด"
+      ]
+    },
+    {
+      "id": "sara-o",
+      "title": "สระโอะ",
+      "symbol": "โ-ะ",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082124.png",
+      "sound": "https://example.com/audio/sara-o.mp3",
+      "category": "combined",
+      "position": "around",
+      "rtgs": "o",
+      "pronunciation": "เสียงสั้น เหมือนในคำว่า โละ",
+      "examples": [
+        {
+          "word": "โละ",
+          "rtgs": "lo",
+          "meaning": "to eliminate",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666501.png",
+          "sound": "https://example.com/audio/lo.mp3"
+        },
+        {
+          "word": "โตะ",
+          "rtgs": "to",
+          "meaning": "table (informal)",
+          "image": "https://cdn-icons-png.flaticon.com/512/2662/2662503.png",
+          "sound": "https://example.com/audio/to.mp3"
+        }
+      ],
+      "practice": [
+        "โละ", "โตะ", "โกะ", "โปะ", "โดะ"
+      ]
+    },
+    {
+      "id": "sara-oo",
+      "title": "สระโอ",
+      "symbol": "โ-",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082126.png",
+      "sound": "https://example.com/audio/sara-oo.mp3",
+      "category": "combined",
+      "position": "before",
+      "rtgs": "oo",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า โต",
+      "examples": [
+        {
+          "word": "โต",
+          "rtgs": "too",
+          "meaning": "big",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666505.png",
+          "sound": "https://example.com/audio/too.mp3"
+        },
+        {
+          "word": "โค",
+          "rtgs": "khoo",
+          "meaning": "cow",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864499.png",
+          "sound": "https://example.com/audio/khoo.mp3"
+        },
+        {
+          "word": "โล",
+          "rtgs": "loo",
+          "meaning": "world",
+          "image": "https://cdn-icons-png.flaticon.com/512/814/814513.png",
+          "sound": "https://example.com/audio/loo.mp3"
+        }
+      ],
+      "practice": [
+        "โต", "โค", "โล", "โม", "โก"
+      ]
+    },
+    {
+      "id": "sara-ai-mai-malai",
+      "title": "สระไอไม้มลาย",
+      "symbol": "ไ-",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082128.png",
+      "sound": "https://example.com/audio/sara-ai-mai-malai.mp3",
+      "category": "special",
+      "position": "before",
+      "rtgs": "ai",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า ไก่",
+      "examples": [
+        {
+          "word": "ไก่",
+          "rtgs": "kai",
+          "meaning": "chicken",
+          "image": "https://cdn-icons-png.flaticon.com/512/1864/1864499.png",
+          "sound": "https://example.com/audio/kai.mp3"
+        },
+        {
+          "word": "ไป",
+          "rtgs": "pai",
+          "meaning": "to go",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666501.png",
+          "sound": "https://example.com/audio/pai.mp3"
+        },
+        {
+          "word": "ไม้",
+          "rtgs": "mai",
+          "meaning": "wood",
+          "image": "https://cdn-icons-png.flaticon.com/512/2933/2933775.png",
+          "sound": "https://example.com/audio/mai.mp3"
+        }
+      ],
+      "practice": [
+        "ไก่", "ไป", "ไม้", "ไข่", "ไล่"
+      ]
+    },
+    {
+      "id": "sara-ai-mai-muan",
+      "title": "สระใอไม้ม้วน",
+      "symbol": "ใ-",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082130.png",
+      "sound": "https://example.com/audio/sara-ai-mai-muan.mp3",
+      "category": "special",
+      "position": "before",
+      "rtgs": "ai",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า ใจ",
+      "examples": [
+        {
+          "word": "ใจ",
+          "rtgs": "chai",
+          "meaning": "heart",
+          "image": "https://cdn-icons-png.flaticon.com/512/833/833472.png",
+          "sound": "https://example.com/audio/chai.mp3"
+        },
+        {
+          "word": "ใบ",
+          "rtgs": "bai",
+          "meaning": "leaf",
+          "image": "https://cdn-icons-png.flaticon.com/512/628/628324.png",
+          "sound": "https://example.com/audio/bai.mp3"
+        },
+        {
+          "word": "ใส",
+          "rtgs": "sai",
+          "meaning": "clear",
+          "image": "https://cdn-icons-png.flaticon.com/512/1533/1533913.png",
+          "sound": "https://example.com/audio/sai.mp3"
+        }
+      ],
+      "practice": [
+        "ใจ", "ใบ", "ใส", "ใช้", "ใต้"
+      ]
+    },
+    {
+      "id": "sara-ao",
+      "title": "สระเอา",
+      "symbol": "เ-า",
+      "image": "https://cdn-icons-png.flaticon.com/512/3082/3082132.png",
+      "sound": "https://example.com/audio/sara-ao.mp3",
+      "category": "special",
+      "position": "around",
+      "rtgs": "ao",
+      "pronunciation": "เสียงยาว เหมือนในคำว่า เขา",
+      "examples": [
+        {
+          "word": "เขา",
+          "rtgs": "khao",
+          "meaning": "mountain",
+          "image": "https://cdn-icons-png.flaticon.com/512/720/720014.png",
+          "sound": "https://example.com/audio/khao.mp3"
+        },
+        {
+          "word": "เรา",
+          "rtgs": "rao",
+          "meaning": "we",
+          "image": "https://cdn-icons-png.flaticon.com/512/3048/3048122.png",
+          "sound": "https://example.com/audio/rao.mp3"
+        },
+        {
+          "word": "เงา",
+          "rtgs": "ngao",
+          "meaning": "shadow",
+          "image": "https://cdn-icons-png.flaticon.com/512/2666/2666505.png",
+          "sound": "https://example.com/audio/ngao.mp3"
+        }
+      ],
+      "practice": [
+        "เขา", "เรา", "เงา", "เบา", "เปา"
+      ]
+    }
+  ]
+}
